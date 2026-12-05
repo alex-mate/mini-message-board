@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/styles.css">
+    <title>Message Details</title>
+</head>
+<body>
+    <header class="topbar">
+        <div class="topbar-inner">
+            <a href="/" class="logo">> developer-board</a>
+            <a href="/new" class="btn">+ new_message</a>
+        </div>
+    </header>
+
+    <main class="container small-container">
+        <section class="terminal-box">
+            <p class="terminal-line">open.message()</p>
+            <h1>Message details</h1>
+
+            <div class="details-block">
+                <p><span class="label">user:</span> <%= message.user %></p>
+                <p><span class="label">time:</span> <%= message.added.toLocaleString() %></p>
+            </div>
+
+            <div class="message-body single-message">
+                <p><%= message.text %></p>
+            </div>
+
+            <div class="message-actions">
+                <a href="/">return_home()</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Mini Message Board · The Odin Project</p>
+    </footer>
+</body>
+</html>

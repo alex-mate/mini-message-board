@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/styles.css">
+    <title>New Message</title>
+</head>
+<body>
+    <header class="topbar">
+        <div class="topbar-inner">
+            <a href="/" class="logo">> developer-board</a>
+            <a href="/" class="btn">back_home()</a>
+        </div>
+    </header>
+
+    <main class="container small-container">
+        <section class="terminal-box">
+            <p class="terminal-line">create.newMessage()</p>
+            <h1>Post a new message</h1>
+            <p class="subtitle">Fill in the fields below and submit your message.</p>
+
+            <form action="/new" method="POST" class="message-form">
+                <div class="form-group">
+                    <label for="user">user_name</label>
+                    <input type="text" id="user" name="user" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="text">message_text</label>
+                    <textarea id="text" name="text" rows="6" required></textarea>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn">submit_message()</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Mini Message Board · The Odin Project</p>
+    </footer>
+</body>
+</html>

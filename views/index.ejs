@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/styles.css">
+    <title>Developer Board</title>
+</head>
+<body>
+    <header class="topbar">
+        <div class="topbar-inner">
+            <a href="/" class="logo">> developer-board</a>
+            <a href="/new" class="btn">+ new_message</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero terminal-box">
+            <p class="terminal-line">system.init()</p>
+            <h1>Developer Message Board</h1>
+            <p class="subtitle">
+                A minimalist board for messages, experiments, and tiny conversations.
+            </p>
+        </section>
+
+        <section class="terminal-box">
+            <div class="section-header">
+                <h2>messages.log</h2>
+                <span><%= messages.length %> entries</span>
+            </div>
+
+            <div class="messages-list">
+                <% messages.forEach((message, index) => { %>
+                    <article class="message-card">
+                        <div class="message-meta">
+                            <p><span class="label">user:</span> <%= message.user %></p>
+                            <p><span class="label">time:</span> <%= message.added.toLocaleString() %></p>
+                        </div>
+
+                        <div class="message-body">
+                            <p><%= message.text %></p>
+                        </div>
+
+                        <div class="message-actions">
+                            <a href="/message/<%= index %>">view_details()</a>
+                        </div>
+                    </article>
+                <% }) %>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Mini Message Board · The Odin Project</p>
+    </footer>
+</body>
+</html>
